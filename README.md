@@ -45,6 +45,7 @@ The first run downloads the embedding model (about 420 MB).
 - `nigerian_train.csv`: Nigerian-context training messages
 - `train_first60.csv`: my first 60 Nigerian-context messages (training)
 - `locked_test_80.csv`: the locked test set (80 messages), run once
+- > **Update:** v3 adds link analysis and combines it with this text model: https://github.com/Bidex1233/v3_phishing_detection_url_link_detector
 
 
 
